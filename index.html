@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tom's Quality Outdoor Services</title>
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#22c55e,#4ade80,#38bdf8);
+    min-height:100vh;
+    color:white;
+}
+
+/* HEADER */
+
+.header{
+    max-width:1100px;
+    margin:25px auto 0;
+    position:relative;
+
+    background:rgba(31,41,55,.65);
+    backdrop-filter:blur(12px);
+
+    border-radius:25px;
+    padding:25px 40px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+    border:1px solid rgba(255,255,255,.15);
+}
+
+/* LOGO */
+
+.logo-container{
+    position:absolute;
+    left:25px;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+.logo{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+    filter:drop-shadow(0 4px 10px rgba(0,0,0,.25));
+}
+
+/* COMPANY NAME */
+
+.company-name{
+    font-size:2.3rem;
+    font-weight:800;
+    color:white;
+    text-align:center;
+}
+
+/* PHONE */
+
+.phone-box{
+    position:absolute;
+    right:25px;
+    top:50%;
+    transform:translateY(-50%);
+
+    background:rgba(255,255,255,.95);
+    color:#166534;
+
+    padding:12px 20px;
+    border-radius:15px;
+
+    font-size:1.15rem;
+    font-weight:bold;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.25);
+}
+
+/* MAIN CONTENT */
+
+.container{
+    max-width:1100px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.service-card{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+.service-title{
+    font-size:2.7rem;
+    font-weight:bold;
+    color:white;
+    margin-bottom:30px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.service{
+    background:rgba(255,255,255,.18);
+    border-radius:15px;
+    padding:20px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    font-size:1.2rem;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.service:hover{
+    transform:translateY(-5px);
+    background:rgba(255,255,255,.28);
+}
+
+.icon{
+    font-size:2rem;
+}
+
+/* PRICE */
+
+.price{
+    margin-top:40px;
+    font-size:4rem;
+    font-weight:900;
+    color:#ffd600;
+}
+
+/* PHONE LARGE */
+
+.phone-large{
+    margin-top:20px;
+    font-size:3rem;
+    font-weight:900;
+    color:white;
+}
+
+/* RATING */
+
+.rating-box{
+    margin-top:35px;
+    background:rgba(255,255,255,.15);
+    border-radius:15px;
+    padding:20px;
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+.stars{
+    color:#ffd700;
+    margin-left:10px;
+}
+
+/* REVIEWS */
+
+.reviews{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:25px;
+}
+
+.review-card{
+    background:rgba(255,255,255,.15);
+    border-radius:15px;
+    padding:20px;
+}
+
+.review-name{
+    color:#ffd700;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+    .header{
+        flex-direction:column;
+        gap:15px;
+        padding:25px 15px;
+    }
+
+    .logo-container{
+        position:static;
+        transform:none;
+    }
+
+    .phone-box{
+        position:static;
+        transform:none;
+        margin-top:10px;
+    }
+
+    .company-name{
+        font-size:1.6rem;
+    }
+
+    .price{
+        font-size:2.8rem;
+    }
+
+    .phone-large{
+        font-size:2rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo-container">
+        <!-- PUT YOUR FILE HERE -->
+        <img src="logo.png" alt="Company Logo" class="logo">
+    </div>
+
+    <div class="company-name">
+        Tom's Quality Outdoor Services
+    </div>
+
+    <div class="phone-box">
+        📞 321-349-6578
+    </div>
+
+</header>
+
+<div class="container">
+
+    <div class="service-card">
+
+        <div class="service-title">
+            Full Exterior Home Cleanup
+        </div>
+
+        <div class="services">
+
+            <div class="service"><span class="icon">🌿</span> Lawn Mow</div>
+            <div class="service"><span class="icon">🌳</span> Bush / Tree Trimming</div>
+            <div class="service"><span class="icon">💦</span> Pressure Wash</div>
+            <div class="service"><span class="icon">✨</span> Window Clean</div>
+            <div class="service"><span class="icon">🪵</span> Re-Mulch</div>
+
+        </div>
+
+        <div class="price">ONLY $549</div>
+
+        <div class="phone-large">CALL NOW: 321-349-6578</div>
+
+        <div class="rating-box">
+            5 Star Rated on Google <span class="stars">★★★★★</span>
+        </div>
+
+        <div class="reviews">
+
+            <div class="review-card">
+                <div class="review-name">Carissa C.</div>
+                <div>Tom is incredibly reliable and hardworking.</div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-name">Sean P.</div>
+                <div>Excellent work every time.</div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-name">Terry H.</div>
+                <div>A pleasure to work with Tom.</div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+const price = document.querySelector('.price');
+
+setInterval(() => {
+    price.style.transform = "scale(1.05)";
+    setTimeout(() => price.style.transform = "scale(1)", 300);
+}, 2000);
+</script>
+
+</body>
+</html>
