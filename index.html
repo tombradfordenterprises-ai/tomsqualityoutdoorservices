@@ -43,6 +43,29 @@ body{
     box-shadow:0 10px 30px rgba(0,0,0,.25);
     border:1px solid rgba(255,255,255,.15);
 }
+.pricing-link-container{
+    margin-top:40px;
+}
+
+.pricing-link{
+    display:inline-block;
+    padding:15px 30px;
+    background:rgba(255,255,255,.18);
+    color:white;
+    text-decoration:none;
+    font-size:1.2rem;
+    font-weight:bold;
+    border-radius:15px;
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.15);
+    transition:.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.pricing-link:hover{
+    transform:translateY(-3px);
+    background:rgba(255,255,255,.28);
+}
 
 /* LOGO */
 
@@ -114,23 +137,49 @@ body{
 }
 
 .services{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    display:flex;
+    flex-direction:column;
     gap:20px;
+    max-width:600px;
+    margin:0 auto;
 }
 
 .service{
     background:rgba(255,255,255,.18);
     border-radius:15px;
-    padding:20px;
+    padding:18px;
+    transition:.3s;
+}
+
+.service summary{
+    list-style:none;
+    cursor:pointer;
     display:flex;
     align-items:center;
     gap:15px;
     font-size:1.2rem;
     font-weight:bold;
-    transition:.3s;
 }
 
+.service summary::-webkit-details-marker{
+    display:none;
+}
+
+.service p{
+    margin-top:15px;
+    line-height:1.6;
+    font-size:1rem;
+    font-weight:normal;
+    color:#f3f4f6;
+}
+
+.service[open]{
+    background:rgba(255,255,255,.28);
+}
+
+.service:hover{
+    transform:translateY(-5px);
+}
 .service:hover{
     transform:translateY(-5px);
     background:rgba(255,255,255,.28);
@@ -257,17 +306,36 @@ body{
 
         <div class="service-title">
             Full Exterior Home Cleanup
+<div class="pricing-link-container">
+    <a href="pricing.html" class="pricing-link">
+        Or See Individual Pricing →
+    </a>
+</div>
         </div>
 
-        <div class="services">
+       <div class="services">
 
-            <div class="service"><span class="icon">🌿</span> Lawn Mow</div>
-            <div class="service"><span class="icon">🌳</span> Bush / Tree Trimming</div>
-            <div class="service"><span class="icon">💦</span> Pressure Wash</div>
-            <div class="service"><span class="icon">✨</span> Window Clean</div>
-            <div class="service"><span class="icon">🪵</span> Re-Mulch</div>
+    <details class="service">
+        <summary><span class="icon">🌿</span> Lawn Care</summary>
+        <p>Professional mowing, edging, trimming, and blowing off of surfaces around the home.</p>
+    </details>
 
-        </div>
+    <details class="service">
+        <summary><span class="icon">🌳</span> Bush & Tree Trimming</summary>
+        <p>Removal of excess branches on trees and bushes.</p>
+    </details>
+
+    <details class="service">
+        <summary><span class="icon">💦</span> Pressure Washing</summary>
+        <p>Pressure Washing of the Driveway, Sidewalks, and exterior of home</p>
+    </details>
+
+    <details class="service">
+        <summary><span class="icon">🪵</span> Re-Mulching</summary>
+        <p>Fresh mulch added to existing planters to fill in gaps and cover bare spots.</p>
+    </details>
+
+</div>
 
         <div class="price">ONLY $549</div>
 
