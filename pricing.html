@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Individual Pricing - Tom's Quality Outdoor Services</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#22c55e,#4ade80,#38bdf8);
+    min-height:100vh;
+    color:white;
+    padding:40px 20px;
+}
+
+.pricing-container{
+    max-width:900px;
+    margin:auto;
+    background:rgba(31,41,55,.65);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+    border:1px solid rgba(255,255,255,.15);
+}
+
+.title{
+    text-align:center;
+    font-size:2.5rem;
+    font-weight:800;
+    margin-bottom:30px;
+}
+
+.pricing-grid{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.price-box{
+    background:rgba(255,255,255,.15);
+    border-radius:15px;
+    padding:22px;
+    font-size:1.25rem;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.price-box:hover{
+    background:rgba(255,255,255,.25);
+    transform:translateY(-3px);
+}
+
+.back-button{
+    display:inline-block;
+    margin-top:35px;
+    text-decoration:none;
+    color:white;
+    background:rgba(255,255,255,.15);
+    padding:14px 25px;
+    border-radius:15px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.back-button:hover{
+    background:rgba(255,255,255,.25);
+}
+
+.phone{
+    text-align:center;
+    font-size:1.8rem;
+    font-weight:900;
+    margin-top:30px;
+    color:#ffd600;
+}
+
+</style>
+</head>
+<body>
+
+<div class="pricing-container">
+
+    <div class="title">
+        Individual Service Pricing
+    </div>
+
+    <div class="pricing-grid">
+
+        <div class="price-box">
+            🌿 Lawn Mow: $50 - $150
+        </div>
+
+        <div class="price-box">
+            💦 Pressure Wash: $125 per driveway, other services vary
+        </div>
+
+        <div class="price-box">
+            🌳 Tree Trimming: Palm Trees ($40 each), other trees vary
+        </div>
+
+        <div class="price-box">
+            🏠 Gutter Cleaning: $125 - $200
+        </div>
+
+    </div>
+
+    <div class="phone">
+        📞 Call Tom: 321-349-6578
+    </div>
+
+    <a href="index.html" class="back-button">
+        ← Back to Package Deal
+    </a>
+
+</div>
+
+</body>
+</html>
